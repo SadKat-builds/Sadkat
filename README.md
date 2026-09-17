@@ -8,8 +8,8 @@ Alongside my professional work, I study systems programming, database internals,
 
 ## Selected work
 
-* [Poseidon](https://github.com/sadkat-md/Poseidon)  An append-only key-value storage engine written in Rust, developed to study storage formats, indexing, recovery, checksums, and segment management.
-* [C++ Load Balancer](https://github.com/sadkat-md/Load_Balancer_in_Cpp)  A TCP load balancer implementing round-robin routing, backend health checks, bidirectional forwarding, and configuration reloads.
+* [Poseidon](https://github.com/sadkat-md/Poseidon)-An append-only key-value storage engine written in Rust, developed to study storage formats, indexing, recovery, checksums, and segment management.
+* [C++ Load Balancer](https://github.com/sadkat-md/Load_Balancer_in_Cpp)-A TCP load balancer implementing round-robin routing, backend health checks, bidirectional forwarding, and configuration reloads.
 
 ## Areas of focus
 
